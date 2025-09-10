@@ -1,0 +1,27 @@
+p {
+    color: #1C1D1F;
+    font-size: 18px;
+    line-height: 1.5;       /* Espaciado entre líneas */
+}
+
+/* Estilo para el contenedor de imágenes */
+div {
+    display: flex; 
+    justify-content: space-around;
+    border: 2px solid #BE6841;
+    padding: 20px;        
+    gap: 10px;              /* Espacio entre imágenes */
+}
+img {
+    width: auto;           /* Ancho de las imágenes */
+    height: 300px;          /* Altura automática para mantener la proporción */
+    border-radius: 10px;   /* Bordes redondeados */
+}
+.texto-movimiento {
+  font-size: 32px; 
+  font-weight: bold;
+  text-align: center;     /* Alineación del texto */
+  color:  #84482D;
+}
+
+
